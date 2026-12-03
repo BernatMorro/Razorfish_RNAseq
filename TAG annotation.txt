@@ -1,0 +1,52 @@
+locus ID	gene label	protein annotation	original KUD50 group	zebrafish annotation
+Xnov1A000911	a2m	alpha-2-macroglobulin	A	a2m
+Xnov1A003176	adgrl4	adhesion G protein-coupled receptor L4	A	adgrl4
+Xnov1A037418	arhgap19	rho GTPase-activating protein 19	B	arhgap19
+Xnov1A012191	bfsp1	filensin	Other	bfsp1
+Xnov1A023171	camk2n1a	calcium/calmodulin-dependent protein kinase II inhibitor 1a	A	camk2n1a
+Xnov1A012212	cenpk	centromere protein K	B	cenpk
+Xnov1A027575	col4a1	type IV collagen alpha 1 chain, partial	A	col4a1
+Xnov1A036608	col4a6	collagen alpha-6(IV) chain isoform X6	A	col4a6
+Xnov1A011803	dsn1	Kinetochore-associated protein DSN1 homolog	B	dsn1
+Xnov1A007755	hsp90aa1	heat shock protein HSP 90-alpha 1	A	hsp90aa1
+Xnov1A028200	ier5l	immediate early response gene 5-like protein	A	ier5l
+Xnov1A039171	irf4	interferon regulatory factor 4	Other	irf4a
+Xnov1A035086	isl2a	insulin gene enhancer protein isl-2a	A	isl2a
+Xnov1A028328	kcnip3	Kv channel interacting protein 3, calsenilin	A	kcnip3b
+Xnov1A026559	kif23	kinesin-like protein KIF23 isoform X3	B	kif23
+Xnov1A009042	klhdc8a	kelch domain-containing protein 8A	Other	klhdc8a 
+Xnov1A024048	lmanl	mannose-specific lectin-like	A	lman2lb
+Xnov1A039103	lratl	lecithin retinol acyltransferase-like	A	lratb.1
+Xnov1A026550	mcm10	protein MCM10 homolog isoform X2	B	mcm10
+Xnov1A015880	melk	maternal embryonic leucine zipper kinase isoform X1	B	melk
+Xnov1A013700	mfap2	microfibrillar-associated protein 2 isoform X2	A	mfap2
+Xnov1A010209	mrnip	MRN complex-interacting protein isoform X3	B	mrnip
+Xnov1A037749	mtbp	mdm2-binding protein isoform X1	B	mtbp
+Xnov1A023619	mterf2	Mitochondrial transcription termination factor 2	Other	mterf2
+Xnov1A009828	myom1	myomesin-1 isoform X2	A	myom1a
+Xnov1A005494	naprt	nicotinate phosphoribosyltransferase	Other	naprt
+Xnov1A003928	ncaph2	condensin-2 complex subunit H2	B	ncaph2
+Xnov1A038353	neil1	endonuclease 8-like 1 isoform X2	B	neil1
+Xnov1A028386	nrxn3al	neurexin-3a-like	A	nrxn3a
+Xnov1A041735	otop2	proton channel OTOP2	A	otop2
+Xnov1A000585	pcdh1g21	protocadherin 1 gamma 21	A	pcdh1g1
+Xnov1A005311	pex11a	peroxisomal membrane protein 11A	Other	pex11a
+Xnov1A029155	prodha1	proline dehydrogenase 1	A	prodha
+Xnov1A001142	serpinh1l	serpin H1-like	A	serpinh1b
+Xnov1A015835	haus8	HAUS augmin-like complex subunit 8	B	si:ch211-153a8.4
+Xnov1A019945	rdd1	Required for drug-induced death protein 1	Other	si:dkey-126g1.9
+Xnov1A042478	col23a1l	collagen alpha-1(XXIII) chain-like	A	si:dkeyp-44a8.4
+Xnov1A024299	smtnl	smoothelin-like protein 1 isoform X1	A	smtnl
+Xnov1A023781	srl	sarcalumenin isoform X2	A	srl
+Xnov1A001483	tmem236l	transmembrane protein 236-like	Other	tmem236
+Xnov1A038841	usp2l	ubiquitin carboxyl-terminal hydrolase 2-like	B	usp2a
+Xnov1A021974	vtna	vitronectin a	A	vtna
+Xnov1A007273	zfyve9	zinc finger FYVE domain-containing protein 9 isoform X1	B	zfyve9b
+Xnov1A013885	naif1	nuclear apoptosis-inducing factor 1	Female	naif1
+Xnov1A002124	gpr183l	G-protein coupled receptor 183-like	Female	gpr183l
+Xnov1A042950	LOC117832690	uncharacterized protein LOC117832690 isoform X2	Female	-
+Xnov1A031124	naif1	nuclear apoptosis-inducing factor 1	Female	naif1
+Xnov1A019788	ccdc18	coiled-coil domain-containing protein 18 	B	ccdc18
+Xnov1A027877	ugt2c1l	UDP-glucuronosyltransferase 2C1-like	A	ugt2b1
+Xnov1A001622	c1qrl	complement component C1q receptor-like 	A	clec14a
+Xnov1A033446	glb1l2	beta-galactosidase-1-like protein 2	A	glb1l2
